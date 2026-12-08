@@ -9,6 +9,25 @@
     <description>Update feed for bimover</description>
 
     <item>
+        <title>bimover 1.2.4</title>
+        <pubDate>Tue, 08 Dec 2026 09:47:19 +0100</pubDate>
+        <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+        <sparkle:releaseNotes><![CDATA[
+        <ul>
+            <li>Neu: Beschreibungen lassen sich diktieren, in der Sprache der App oder einer anderen.</li><li>«Bildschirm aufnehmen» hat einen eigenen Teil und sagt, wann es nicht geht.</li>
+        </ul>
+        ]]></sparkle:releaseNotes>
+
+        <enclosure url="https://github.com/bimover/bimover/releases/download/v1.2.4/bimover-1.2.4.zip"
+            xml:lang="de"
+            sparkle:shortVersionString="1.2.4"
+            sparkle:version="202612080840"
+            sparkle:edSignature="Hrx7fN/u383F/L4woPG3SYF3VVk2YOcLpDtIikPf1ZbC+1uI2xhN3pwo/BtspwBgIq5rGTAlQXc6AVgNvW5vCQ=="
+            length="23679730"
+            type="application/zip"/>
+    </item>
+
+    <item>
         <title>bimover 1.2.3</title>
         <pubDate>Tue, 08 Dec 2026 06:40:10 +0100</pubDate>
         <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
